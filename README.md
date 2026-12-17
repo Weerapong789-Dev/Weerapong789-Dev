@@ -6,8 +6,8 @@ I build LLM agents, RAG and Text-to-SQL systems, and take machine learning model
 
 ### What I work on
 
-- **LLM applications:** agents and tool calling (LangGraph, LangChain, MCP), RAG with hybrid search and reranking, Text-to-SQL
-- **LLMOps:** evaluation sets, guardrails, tracing (LangSmith, Langfuse) and CI gates that block releases below an accuracy bar
+- **LLM applications:** agents and tool calling (LangGraph, LangChain), RAG with hybrid search and reranking, Text-to-SQL
+- **LLMOps:** evaluation sets, guardrails, tracing (LangSmith) and CI with automated LLM-evaluation checks
 - **Machine learning:** NLP, computer vision and time-series forecasting with PyTorch, Hugging Face, YOLO and MediaPipe
 - **Deployment:** Docker, FastAPI, AWS (Lambda, SAM, SageMaker, EC2) and Azure
 
